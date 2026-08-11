@@ -3,58 +3,188 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Registration Form</title>
-    <link rel="stylesheet" href="style.css">
+    <title>My Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background: #0078ff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #005ecb;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            height: 400px;
+            background: linear-gradient(to right, #0078ff, #00c6ff);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            background: white;
+            color: #0078ff;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #eee;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #0078ff;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        form button {
+            background: #0078ff;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        form button:hover {
+            background: #005ecb;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-<div class="container">
-    <h2>Registration Form</h2>
+<header>
+    <h1>My Website</h1>
+    <p>A Simple Responsive HTML Page</p>
+</header>
 
-    <form id="registerForm">
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
 
-        <label>First Name</label>
-        <input type="text" id="name">
-        
-         <label>Last Name</label>
-        <input type="text" id="name">
+<section class="hero" id="home">
+    <h1>Welcome to My Website</h1>
+    <p>Create beautiful websites with HTML and CSS.</p>
+    <a href="#about" class="btn">Learn More</a>
+</section>
 
-        <label>Email</label>
-        <input type="email" id="email">
+<section id="about">
+    <div class="card">
+        <h2>About Us</h2>
+        <p>
+            This is a sample webpage created using only HTML and CSS.
+            It is fully responsive and easy to customize.
+        </p>
+    </div>
+</section>
 
-        <label>Phone Number</label>
-        <input type="tel" id="phone">
+<section id="contact">
+    <div class="card">
+        <h2>Contact Us</h2>
 
-        <label>Gender</label><br>
-        <input type="radio" name="gender" value="Male"> Male
-        <input type="radio" name="gender" value="Female"> Female
-       
-        <br><br>
+        <form>
+            <input type="text" placeholder="Your Name" required>
 
-        
-        <label>Address</label>
-        <textarea id="address" rows="3"></textarea>
+            <input type="email" placeholder="Your Email" required>
 
-        <label>City</label>
-        <input type="text" id="city">
+            <textarea rows="5" placeholder="Your Message" required></textarea>
 
-        <label>State</label>
-        <input type="text" id="state">
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
 
-        <label>Password</label>
-        <input type="password" id="password">
-
-        <label>Confirm Password</label>
-        <input type="password" id="confirmPassword">
-
-        <button type="submit">Register</button>
-
-        <p id="message"></p>
-
-    </form>
-</div>
-
-<script src="script.js"></script>
+<footer>
+    <p>&copy; 2026 My Website. All rights reserved.</p>
+</footer>
 
 </body>
 </html>
